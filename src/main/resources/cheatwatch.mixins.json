@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "net.cheatwatch.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftClientMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "ChatScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

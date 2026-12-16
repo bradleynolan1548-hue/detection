@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cheatwatch",
+  "version": "${version}",
+  "name": "CheatWatch",
+  "description": "Client-side PvP cheat spotter. Type /cheats <player> to see (only you) whether someone you fought looks like they're cheating. Type /cheats for the menu.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.cheatwatch.CheatWatchMod"]
+  },
+  "mixins": ["cheatwatch.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
